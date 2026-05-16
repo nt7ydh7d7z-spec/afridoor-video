@@ -1,0 +1,23 @@
+{
+  "name": "afridoor-video",
+  "version": "1.0.0",
+  "description": "AfriDoor — Vidéo promotionnelle Reel Instagram",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render AfriDoorReel out/afridoor-reel.mp4",
+    "still": "remotion still AfriDoorReel --frame=0 out/preview.png"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "remotion": {
+    "entryPoint": "src/index.ts"
+  }
+}
